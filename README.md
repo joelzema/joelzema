@@ -11,6 +11,12 @@ Jag studerar systemvetenskap vid Örebro universitet och söker en möjlighet at
 
 ## Projekt
 
+### [TigrinyaLingo](https://github.com/joelzema/TigrinyaLingo)
+
+Jag utvecklar TigrinyaLingo, en webbapp för att lära sig tigrinja med svenska som stöd. Idén växte fram ur min egen vilja att bli bättre på tigrinja. För mig handlar språket också om att kunna delta i samtal med familjen och behålla kontakten med min eritreanska kultur. Jag vill ge fler möjlighet att lära sig eller återknyta till sitt modersmål när det finns få lärresurser på nätet. Appen är också till för den som är nyfiken på tigrinja och vill börja från grunden.
+
+I appen får användaren öva på vardagssituationer, till exempel hur man hälsar på olika personer eller berättar vad man gjorde i går. Jag bygger den i C# med ASP.NET Core MVC, Entity Framework Core och SQL Server. Quizresultaten används för att föreslå vilka uttryck användaren behöver repetera, och jag har byggt en redigerare så att ord och fraser kan förbättras direkt i appen.
+
 ### [OttosHatShop](https://github.com/NoccoPLSb/OttosHatShop)
 
 Ett grupprojekt vid Örebro universitet där vi utvecklade ett verksamhetssystem för ett hattföretag. Projektet använder ASP.NET Core MVC och MongoDB samt bygger på Clean Architecture. Gruppen arbetade med Scrum, XP och user stories.
