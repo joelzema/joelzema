@@ -17,6 +17,8 @@ Jag utvecklar TigrinyaLingo, en webbapp för att lära sig tigrinja med svenska 
 
 I appen får användaren öva på vardagssituationer, till exempel hur man hälsar på olika personer eller berättar vad man gjorde i går. Jag bygger den i C# med ASP.NET Core MVC, Entity Framework Core och SQL Server. Quizresultaten används för att föreslå vilka uttryck användaren behöver repetera, och jag har byggt en redigerare så att ord och fraser kan förbättras direkt i appen.
 
+Tigrinja är min utgångspunkt. På sikt vill jag använda det jag lär mig här för att bygga ut appen med fler språk som har begränsat utrymme i språkappar som Duolingo och i andra digitala lärverktyg. Jag vill börja med att göra tigrinja lättare att lära sig och sedan bygga vidare tillsammans med människor som talar nästa språk. De kan bidra med de uttryck, tilltalsformer och vardagssamtal som gör att en lektion känns naturlig på just deras språk.
+
 ### [OttosHatShop](https://github.com/NoccoPLSb/OttosHatShop)
 
 Ett grupprojekt vid Örebro universitet där vi utvecklade ett verksamhetssystem för ett hattföretag. Projektet använder ASP.NET Core MVC och MongoDB samt bygger på Clean Architecture. Gruppen arbetade med Scrum, XP och user stories.
