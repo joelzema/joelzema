@@ -24,7 +24,3 @@ Tigrinja är min utgångspunkt. På sikt vill jag använda det jag lär mig här
 Ett grupprojekt vid Örebro universitet där vi utvecklade ett verksamhetssystem för ett hattföretag. Projektet använder ASP.NET Core MVC och MongoDB samt bygger på Clean Architecture. Gruppen arbetade med Scrum, XP och user stories.
 
 Jag deltog i utvecklingen tillsammans med andra studenter. Länken går till gruppens gemensamma repository.
-
-## Söker SUP våren 2027
-
-Jag är intresserad av att bidra till ett utvecklingsprojekt inom webb, databaser eller verksamhetssystem, där jag kan använda och fördjupa mina kunskaper.
